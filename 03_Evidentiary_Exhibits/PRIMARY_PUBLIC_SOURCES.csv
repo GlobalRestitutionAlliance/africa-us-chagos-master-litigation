@@ -1,0 +1,4 @@
+source_id,portal_name,url,type,status,notes
+AFRICA-US-CH-SRC-001,"US National Archives",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+AFRICA-US-CH-SRC-002,"UK National Archives",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+AFRICA-US-CH-SRC-003,"DoD declassified records (FOIA)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
