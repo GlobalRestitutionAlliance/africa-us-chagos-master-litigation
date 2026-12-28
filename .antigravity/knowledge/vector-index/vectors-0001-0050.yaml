@@ -1,0 +1,42 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: africa-us-chagos-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: CHA-VEC-0001
+    title: "1966 US-UK agreement establishing the Diego Garcia lease"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHA-VEC-0002
+    title: "1971-1973 base construction coinciding with the expulsion window"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHA-VEC-0003
+    title: "Cold War logistics, communication and (verify) wartime support roles of the base"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHA-VEC-0004
+    title: "1980 Iran-rescue operation staging (Operation Eagle Claw) and related Cold War planning"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHA-VEC-0005
+    title: "US positioning on Chagossian return and the 2019 ICJ advisory opinion"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
